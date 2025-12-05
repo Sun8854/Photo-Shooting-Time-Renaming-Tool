@@ -16,6 +16,8 @@
    ```
 
 ## 使用方式
+- 可直接双击app.zip中的app.exe
+- 也可通过命令行运行
 ```bash
 python src/app.py
 ```
